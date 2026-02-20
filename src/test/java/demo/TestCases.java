@@ -33,166 +33,121 @@ public class TestCases {
         driver = new ChromeDriver(options);
         wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
+@Test
+public void testCase01() throws InterruptedException {
 
-    // ==========================
-    // TEST CASE 01
-    // ==========================
-    @Test
-    public void testCase01() throws InterruptedException {
+    driver.get("https://www.flipkart.com");
 
-        driver.get("https://www.flipkart.com");
+    try {
+        driver.findElement(By.cssSelector("button._2KpZ6l._2doB4z")).click();
+    } catch (Exception ignored) {}
 
-        // Close popup using CSS (NO UNICODE)
-        try {
-            driver.findElement(By.cssSelector("button._2KpZ6l._2doB4z")).click();
-        } catch (Exception ignored) {}
+    driver.findElement(By.name("q")).sendKeys("Washing Machine");
+    driver.findElement(By.name("q")).submit();
 
-        WebElement searchBox = driver.findElement(By.name("q"));
-        searchBox.sendKeys("Washing Machine");
-        searchBox.submit();
+    driver.findElement(By.xpath("//div[contains(text(),'Popularity')]")).click();
 
-        driver.findElement(By.xpath("//div[contains(text(),'Popularity')]")).click();
+    Thread.sleep(3000);
 
-        Thread.sleep(3000);
+    List<WebElement> ratings =
+            driver.findElements(By.xpath("//div[contains(@class,'_3LWZlK')]"));
 
-        List<WebElement> products =
-                driver.findElements(By.xpath("//div[contains(@class,'_1AtVbE')]"));
+    int count = 0;
 
-        int count = 0;
+    for (WebElement ratingElement : ratings) {
 
-        for (WebElement product : products) {
+        String ratingText = ratingElement.getText();
+        double rating = Double.parseDouble(ratingText);
 
-            try {
-                WebElement ratingElement =
-                        product.findElement(By.xpath(".//div[contains(@class,'_3LWZlK')]"));
-
-                String ratingText = ratingElement.getText();
-                double rating = Double.parseDouble(ratingText);
-
-                if (rating <= 4.0) {
-                    count++;
-                }
-
-            } catch (Exception ignored) {}
-        }
-
-        System.out.println("Items with rating <= 4 stars: " + count);
-    }
-
-    // ==========================
-    // TEST CASE 02
-    // ==========================
-    @Test
-    public void testCase02() throws InterruptedException {
-
-        driver.get("https://www.flipkart.com");
-
-        try {
-            driver.findElement(By.cssSelector("button._2KpZ6l._2doB4z")).click();
-        } catch (Exception ignored) {}
-
-        WebElement searchBox = driver.findElement(By.name("q"));
-        searchBox.sendKeys("iPhone");
-        searchBox.submit();
-
-        Thread.sleep(3000);
-
-        List<WebElement> products =
-                driver.findElements(By.xpath("//div[contains(@class,'_1AtVbE')]"));
-
-        for (WebElement product : products) {
-
-            try {
-
-                WebElement discountElement =
-                        product.findElement(By.xpath(".//div[contains(text(),'% off')]"));
-
-                String discountText = discountElement.getText();
-                String cleanDiscount = discountText.replaceAll("[^0-9]", "");
-                int discount = Integer.parseInt(cleanDiscount);
-
-                if (discount > 17) {
-
-                    WebElement titleElement =
-                            product.findElement(By.xpath(".//div[contains(@class,'_4rR01T')]"));
-
-                    String titleText = titleElement.getText();
-
-                    System.out.println("Title: " + titleText);
-                    System.out.println("Discount: " + discount + "%");
-                    System.out.println("----------------");
-                }
-
-            } catch (Exception ignored) {}
+        if (rating <= 4.0) {
+            count++;
         }
     }
 
-    // ==========================
-    // TEST CASE 03
-    // ==========================
-    @Test
-    public void testCase03() throws InterruptedException {
+    System.out.println("Items with rating <= 4 stars: " + count);
+}
 
-        driver.get("https://www.flipkart.com");
+   @Test
+public void testCase02() throws InterruptedException {
 
-        try {
-            driver.findElement(By.cssSelector("button._2KpZ6l._2doB4z")).click();
-        } catch (Exception ignored) {}
+    driver.get("https://www.flipkart.com");
 
-        WebElement searchBox = driver.findElement(By.name("q"));
-        searchBox.sendKeys("Coffee Mug");
-        searchBox.submit();
+    try {
+        driver.findElement(By.cssSelector("button._2KpZ6l._2doB4z")).click();
+    } catch (Exception ignored) {}
 
-        Thread.sleep(3000);
+    driver.findElement(By.name("q")).sendKeys("iPhone");
+    driver.findElement(By.name("q")).submit();
 
-        // Click 4 rating filter WITHOUT special characters
-        List<WebElement> ratingFilters =
-                driver.findElements(By.xpath("//div[@title]"));
+    Thread.sleep(3000);
 
-        for (WebElement filter : ratingFilters) {
-            String titleAttr = filter.getAttribute("title");
-            if (titleAttr != null && titleAttr.contains("4")) {
-                filter.click();
-                break;
-            }
-        }
+    List<WebElement> discounts =
+            driver.findElements(By.xpath("//div[contains(text(),'% off')]"));
 
-        Thread.sleep(3000);
+    for (WebElement discountElement : discounts) {
 
-        List<WebElement> products =
-                driver.findElements(By.xpath("//div[contains(@class,'_1AtVbE')]"));
+        String discountText = discountElement.getText();
+        String clean = discountText.replaceAll("[^0-9]", "");
+        int discount = Integer.parseInt(clean);
 
-        int printed = 0;
+        if (discount > 17) {
 
-        for (WebElement product : products) {
+            WebElement title =
+                    discountElement.findElement(
+                            By.xpath("./ancestor::div[contains(@class,'_1AtVbE')]//div[contains(@class,'_4rR01T')]")
+                    );
 
-            if (printed == 5) break;
-
-            try {
-
-                WebElement titleElement =
-                        product.findElement(By.xpath(".//a[contains(@class,'s1Q9rs')]"));
-
-                WebElement reviewElement =
-                        product.findElement(By.xpath(".//span[contains(@class,'_2_R_DZ')]"));
-
-                WebElement imageElement =
-                        product.findElement(By.xpath(".//img[contains(@class,'_396cs4')]"));
-
-                String titleText = titleElement.getText();
-                String reviewText = reviewElement.getText();
-                String imageUrl = imageElement.getAttribute("src");
-
-                System.out.println("Title: " + titleText);
-                System.out.println("Reviews: " + reviewText);
-                System.out.println("Image URL: " + imageUrl);
-                System.out.println("----------------");
-
-                printed++;
-
-            } catch (Exception ignored) {}
+            System.out.println("Title: " + title.getText());
+            System.out.println("Discount: " + discount + "%");
+            System.out.println("----------------");
         }
     }
+}
+
+  @Test
+public void testCase03() throws InterruptedException {
+
+    driver.get("https://www.flipkart.com");
+
+    try {
+        driver.findElement(By.cssSelector("button._2KpZ6l._2doB4z")).click();
+    } catch (Exception ignored) {}
+
+    driver.findElement(By.name("q")).sendKeys("Coffee Mug");
+    driver.findElement(By.name("q")).submit();
+
+    Thread.sleep(3000);
+
+    driver.findElement(By.xpath("//div[contains(@title,'4')]")).click();
+
+    Thread.sleep(3000);
+
+    List<WebElement> reviewElements =
+            driver.findElements(By.xpath("//span[contains(@class,'_2_R_DZ')]"));
+
+    int printed = 0;
+
+    for (WebElement review : reviewElements) {
+
+        if (printed == 5) break;
+
+        WebElement container =
+                review.findElement(By.xpath("./ancestor::div[contains(@class,'_1AtVbE')]"));
+
+        WebElement title =
+                container.findElement(By.xpath(".//a[contains(@class,'s1Q9rs')]"));
+
+        WebElement image =
+                container.findElement(By.xpath(".//img[contains(@class,'_396cs4')]"));
+
+        System.out.println("Title: " + title.getText());
+        System.out.println("Reviews: " + review.getText());
+        System.out.println("Image URL: " + image.getAttribute("src"));
+        System.out.println("----------------");
+
+        printed++;
+    }
+}
 
     @AfterClass
     public void tearDown() {
