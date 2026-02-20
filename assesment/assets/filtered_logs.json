@@ -5,96 +5,88 @@
             "RESPONSE": null
         },
         {
-            "COMMAND": "[1771574237.425][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [  ],\n            \"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
-            "RESPONSE": "[1771574238.331][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"145.0.7632.77\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"145.0.7632.77 (da516187054a90a4669ee732027b919261341392-refs/branch-heads/7632_45@{#16})\",\n         \"userDataDir\": \"C:\\\\Users\\\\suchi\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir27876_1110270618\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:49678\"\n      },\n      \"goog:processID\": 3092,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"37120115062e4404b5c4589f15f30793\"\n}\n"
+            "COMMAND": "[1771574527.860][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [  ],\n            \"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
+            "RESPONSE": "[1771574528.846][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"145.0.7632.77\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"145.0.7632.77 (da516187054a90a4669ee732027b919261341392-refs/branch-heads/7632_45@{#16})\",\n         \"userDataDir\": \"C:\\\\Users\\\\suchi\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir5912_2031787841\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:53922\"\n      },\n      \"goog:processID\": 20976,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"1a6ba8ff1986cd1f1a2bf10dd2b24247\"\n}\n"
         },
         {
-            "COMMAND": "[1771574238.583][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
-            "RESPONSE": "[1771574242.912][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE Navigate\n"
+            "COMMAND": "[1771574529.338][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1771574533.676][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE Navigate\n"
         },
         {
-            "COMMAND": "[1771574242.919][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"button._2KpZ6l._2doB4z\"\n}\n",
-            "RESPONSE": "[1771574242.997][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"button._2KpZ6l._2doB4z\"}\n  (Session info: chrome=145.0.7632.77)\n"
+            "COMMAND": "[1771574533.686][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"button._2KpZ6l._2doB4z\"\n}\n",
+            "RESPONSE": "[1771574533.753][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"button._2KpZ6l._2doB4z\"}\n  (Session info: chrome=145.0.7632.77)\n"
         },
         {
-            "COMMAND": "[1771574243.013][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1771574243.049][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CC310A9247B3B65BD09C05505966CDF1.d.CF065CB251448547760ABBADA3C7ABDB.e.27\"\n}\n"
+            "COMMAND": "[1771574533.775][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1771574533.846][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.C70D55088AA947C39AD6941B01E18608.d.77F145C22C37FB5BB0C1B66777925980.e.25\"\n}\n"
         },
         {
-            "COMMAND": "[1771574243.061][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND TypeElement {\n   \"id\": \"f.CC310A9247B3B65BD09C05505966CDF1.d.CF065CB251448547760ABBADA3C7ABDB.e.27\",\n   \"text\": \"Washing Machine\",\n   \"value\": [ \"W\", \"a\", \"s\", \"h\", \"i\", \"n\", \"g\", \" \", \"M\", \"a\", \"c\", \"h\", \"i\", \"n\", \"e\" ]\n}\n",
-            "RESPONSE": "[1771574243.501][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE TypeElement\n"
+            "COMMAND": "[1771574533.860][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND TypeElement {\n   \"id\": \"f.C70D55088AA947C39AD6941B01E18608.d.77F145C22C37FB5BB0C1B66777925980.e.25\",\n   \"text\": \"Washing Machine\",\n   \"value\": [ \"W\", \"a\", \"s\", \"h\", \"i\", \"n\", \"g\", \" \", \"M\", \"a\", \"c\", \"h\", \"i\", \"n\", \"e\" ]\n}\n",
+            "RESPONSE": "[1771574534.292][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1771574243.506][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1771574243.535][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CC310A9247B3B65BD09C05505966CDF1.d.CF065CB251448547760ABBADA3C7ABDB.e.27\"\n}\n"
+            "COMMAND": "[1771574534.300][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1771574534.361][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.C70D55088AA947C39AD6941B01E18608.d.77F145C22C37FB5BB0C1B66777925980.e.25\"\n}\n"
         },
         {
-            "COMMAND": "[1771574246.253][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Popularity')]\"\n}\n",
-            "RESPONSE": "[1771574246.301][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CC310A9247B3B65BD09C05505966CDF1.d.5CC306B847B8A947AA91675AC39804F3.e.250\"\n}\n"
+            "COMMAND": "[1771574541.900][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'_3LWZlK')]\"\n}\n",
+            "RESPONSE": "[1771574541.918][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE FindElements [  ]\n"
         },
         {
-            "COMMAND": "[1771574246.306][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND ClickElement {\n   \"id\": \"f.CC310A9247B3B65BD09C05505966CDF1.d.5CC306B847B8A947AA91675AC39804F3.e.250\"\n}\n",
-            "RESPONSE": "[1771574246.436][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE ClickElement\n"
+            "COMMAND": "[1771574541.933][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1771574550.019][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE Navigate\n"
         },
         {
-            "COMMAND": "[1771574249.441][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'_3LWZlK')]\"\n}\n",
-            "RESPONSE": "[1771574249.471][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE FindElements [  ]\n"
+            "COMMAND": "[1771574550.029][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"button._2KpZ6l._2doB4z\"\n}\n",
+            "RESPONSE": "[1771574550.086][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"button._2KpZ6l._2doB4z\"}\n  (Session info: chrome=145.0.7632.77)\n"
         },
         {
-            "COMMAND": "[1771574249.481][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
-            "RESPONSE": "[1771574251.520][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE Navigate\n"
+            "COMMAND": "[1771574550.102][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1771574550.133][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.C70D55088AA947C39AD6941B01E18608.d.C0F1A52FE8B48D33D3F18815DAA48D03.e.283\"\n}\n"
         },
         {
-            "COMMAND": "[1771574251.525][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"button._2KpZ6l._2doB4z\"\n}\n",
-            "RESPONSE": "[1771574251.571][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"button._2KpZ6l._2doB4z\"}\n  (Session info: chrome=145.0.7632.77)\n"
+            "COMMAND": "[1771574550.142][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND TypeElement {\n   \"id\": \"f.C70D55088AA947C39AD6941B01E18608.d.C0F1A52FE8B48D33D3F18815DAA48D03.e.283\",\n   \"text\": \"iPhone\",\n   \"value\": [ \"i\", \"P\", \"h\", \"o\", \"n\", \"e\" ]\n}\n",
+            "RESPONSE": "[1771574550.309][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1771574251.577][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1771574251.631][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CC310A9247B3B65BD09C05505966CDF1.d.E1383A3737A15F6FBFD2AC53B0DEBFC3.e.288\"\n}\n"
+            "COMMAND": "[1771574550.315][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1771574550.331][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.C70D55088AA947C39AD6941B01E18608.d.C0F1A52FE8B48D33D3F18815DAA48D03.e.283\"\n}\n"
         },
         {
-            "COMMAND": "[1771574251.638][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND TypeElement {\n   \"id\": \"f.CC310A9247B3B65BD09C05505966CDF1.d.E1383A3737A15F6FBFD2AC53B0DEBFC3.e.288\",\n   \"text\": \"iPhone\",\n   \"value\": [ \"i\", \"P\", \"h\", \"o\", \"n\", \"e\" ]\n}\n",
-            "RESPONSE": "[1771574251.816][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE TypeElement\n"
+            "COMMAND": "[1771574557.219][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1771574557.240][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE FindElements [  ]\n"
         },
         {
-            "COMMAND": "[1771574251.821][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1771574251.845][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CC310A9247B3B65BD09C05505966CDF1.d.E1383A3737A15F6FBFD2AC53B0DEBFC3.e.288\"\n}\n"
+            "COMMAND": "[1771574557.247][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1771574559.966][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE Navigate\n"
         },
         {
-            "COMMAND": "[1771574257.683][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'% off')]\"\n}\n",
-            "RESPONSE": "[1771574257.702][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE FindElements [  ]\n"
+            "COMMAND": "[1771574559.971][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"button._2KpZ6l._2doB4z\"\n}\n",
+            "RESPONSE": "[1771574559.997][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"button._2KpZ6l._2doB4z\"}\n  (Session info: chrome=145.0.7632.77)\n"
         },
         {
-            "COMMAND": "[1771574257.708][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
-            "RESPONSE": "[1771574259.461][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE Navigate\n"
+            "COMMAND": "[1771574560.004][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1771574560.042][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.C70D55088AA947C39AD6941B01E18608.d.FD319B9DC693B30C28FD02C20334BBE3.e.552\"\n}\n"
         },
         {
-            "COMMAND": "[1771574259.468][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"button._2KpZ6l._2doB4z\"\n}\n",
-            "RESPONSE": "[1771574259.511][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"button._2KpZ6l._2doB4z\"}\n  (Session info: chrome=145.0.7632.77)\n"
+            "COMMAND": "[1771574560.048][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND TypeElement {\n   \"id\": \"f.C70D55088AA947C39AD6941B01E18608.d.FD319B9DC693B30C28FD02C20334BBE3.e.552\",\n   \"text\": \"Coffee Mug\",\n   \"value\": [ \"C\", \"o\", \"f\", \"f\", \"e\", \"e\", \" \", \"M\", \"u\", \"g\" ]\n}\n",
+            "RESPONSE": "[1771574560.240][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1771574259.518][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1771574259.549][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CC310A9247B3B65BD09C05505966CDF1.d.2ECBD83FB22427DD22DAC8BD2D5A1FD7.e.536\"\n}\n"
+            "COMMAND": "[1771574560.244][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1771574560.258][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.C70D55088AA947C39AD6941B01E18608.d.FD319B9DC693B30C28FD02C20334BBE3.e.552\"\n}\n"
         },
         {
-            "COMMAND": "[1771574259.556][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND TypeElement {\n   \"id\": \"f.CC310A9247B3B65BD09C05505966CDF1.d.2ECBD83FB22427DD22DAC8BD2D5A1FD7.e.536\",\n   \"text\": \"Coffee Mug\",\n   \"value\": [ \"C\", \"o\", \"f\", \"f\", \"e\", \"e\", \" \", \"M\", \"u\", \"g\" ]\n}\n",
-            "RESPONSE": "[1771574259.785][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE TypeElement\n"
+            "COMMAND": "[1771574567.001][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@title,'4')]\"\n}\n",
+            "RESPONSE": "[1771574567.018][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.C70D55088AA947C39AD6941B01E18608.d.2211B49D1BB251FE69561F6A31610019.e.637\"\n}\n"
         },
         {
-            "COMMAND": "[1771574259.789][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1771574259.821][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CC310A9247B3B65BD09C05505966CDF1.d.2ECBD83FB22427DD22DAC8BD2D5A1FD7.e.536\"\n}\n"
+            "COMMAND": "[1771574567.023][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND ClickElement {\n   \"id\": \"f.C70D55088AA947C39AD6941B01E18608.d.2211B49D1BB251FE69561F6A31610019.e.637\"\n}\n",
+            "RESPONSE": "[1771574567.178][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1771574265.807][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@title,'4')]\"\n}\n",
-            "RESPONSE": "[1771574265.821][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CC310A9247B3B65BD09C05505966CDF1.d.D64C02D7C37EB038CE7DD0C6E0FF0079.e.664\"\n}\n"
-        },
-        {
-            "COMMAND": "[1771574265.828][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND ClickElement {\n   \"id\": \"f.CC310A9247B3B65BD09C05505966CDF1.d.D64C02D7C37EB038CE7DD0C6E0FF0079.e.664\"\n}\n",
-            "RESPONSE": "[1771574265.977][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE ClickElement\n"
-        },
-        {
-            "COMMAND": "[1771574268.997][INFO]: [37120115062e4404b5c4589f15f30793] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'_2_R_DZ')]\"\n}\n",
-            "RESPONSE": "[1771574269.013][INFO]: [37120115062e4404b5c4589f15f30793] RESPONSE FindElements [  ]\n"
+            "COMMAND": "[1771574570.194][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'_2_R_DZ')]\"\n}\n",
+            "RESPONSE": "[1771574570.212][INFO]: [1a6ba8ff1986cd1f1a2bf10dd2b24247] RESPONSE FindElements [  ]\n"
         }
     ]
 }

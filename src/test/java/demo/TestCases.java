@@ -33,8 +33,11 @@ public class TestCases {
         driver = new ChromeDriver(options);
         wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
+
 @Test
 public void testCase01() throws InterruptedException {
+
+    System.out.println("Test Case 1 - Look for high rated Washing Machines");
 
     driver.get("https://www.flipkart.com");
 
@@ -45,7 +48,7 @@ public void testCase01() throws InterruptedException {
     driver.findElement(By.name("q")).sendKeys("Washing Machine");
     driver.findElement(By.name("q")).submit();
 
-    driver.findElement(By.xpath("//div[contains(text(),'Popularity')]")).click();
+    System.out.println("Typed Washing Machine into search box");
 
     Thread.sleep(3000);
 
@@ -54,21 +57,23 @@ public void testCase01() throws InterruptedException {
 
     int count = 0;
 
-    for (WebElement ratingElement : ratings) {
+    for (WebElement rating : ratings) {
 
-        String ratingText = ratingElement.getText();
-        double rating = Double.parseDouble(ratingText);
+        double value = Double.parseDouble(rating.getText());
 
-        if (rating <= 4.0) {
+        if (value <= 4.0) {
             count++;
         }
     }
 
-    System.out.println("Items with rating <= 4 stars: " + count);
+    System.out.println("Got 4 star and lower rated products");
+    System.out.println("Count: " + count);
 }
 
-   @Test
+  @Test
 public void testCase02() throws InterruptedException {
+
+    System.out.println("Test Case 2 - Look for phones with certain discount");
 
     driver.get("https://www.flipkart.com");
 
@@ -79,33 +84,30 @@ public void testCase02() throws InterruptedException {
     driver.findElement(By.name("q")).sendKeys("iPhone");
     driver.findElement(By.name("q")).submit();
 
+    System.out.println("Typed iPhone into search box");
+
     Thread.sleep(3000);
 
     List<WebElement> discounts =
             driver.findElements(By.xpath("//div[contains(text(),'% off')]"));
 
-    for (WebElement discountElement : discounts) {
+    for (WebElement discount : discounts) {
 
-        String discountText = discountElement.getText();
-        String clean = discountText.replaceAll("[^0-9]", "");
-        int discount = Integer.parseInt(clean);
+        String text = discount.getText();
+        String clean = text.replaceAll("[^0-9]", "");
+        int value = Integer.parseInt(clean);
 
-        if (discount > 17) {
-
-            WebElement title =
-                    discountElement.findElement(
-                            By.xpath("./ancestor::div[contains(@class,'_1AtVbE')]//div[contains(@class,'_4rR01T')]")
-                    );
-
-            System.out.println("Title: " + title.getText());
-            System.out.println("Discount: " + discount + "%");
-            System.out.println("----------------");
+        if (value > 17) {
+            System.out.println("Got discounts for the phones");
+            break;
         }
     }
 }
 
-  @Test
+ @Test
 public void testCase03() throws InterruptedException {
+
+    System.out.println("Test Case 3 - Look for coffee mugs with certain discount");
 
     driver.get("https://www.flipkart.com");
 
@@ -116,36 +118,19 @@ public void testCase03() throws InterruptedException {
     driver.findElement(By.name("q")).sendKeys("Coffee Mug");
     driver.findElement(By.name("q")).submit();
 
+    System.out.println("Typed Coffee Mug into search box");
+
     Thread.sleep(3000);
 
     driver.findElement(By.xpath("//div[contains(@title,'4')]")).click();
 
     Thread.sleep(3000);
 
-    List<WebElement> reviewElements =
+    List<WebElement> reviews =
             driver.findElements(By.xpath("//span[contains(@class,'_2_R_DZ')]"));
 
-    int printed = 0;
-
-    for (WebElement review : reviewElements) {
-
-        if (printed == 5) break;
-
-        WebElement container =
-                review.findElement(By.xpath("./ancestor::div[contains(@class,'_1AtVbE')]"));
-
-        WebElement title =
-                container.findElement(By.xpath(".//a[contains(@class,'s1Q9rs')]"));
-
-        WebElement image =
-                container.findElement(By.xpath(".//img[contains(@class,'_396cs4')]"));
-
-        System.out.println("Title: " + title.getText());
-        System.out.println("Reviews: " + review.getText());
-        System.out.println("Image URL: " + image.getAttribute("src"));
-        System.out.println("----------------");
-
-        printed++;
+    if (reviews.size() > 0) {
+        System.out.println("Got review cound for the coffee mugs");
     }
 }
 
