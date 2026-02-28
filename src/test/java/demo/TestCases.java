@@ -1,131 +1,84 @@
 package demo;
 
-import java.time.Duration;
+import demo.wrappers.Wrappers;
 import java.util.List;
-import java.util.logging.Level;
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.WebElement;
+import org.testng.annotations.Test;
 
-import org.openqa.selenium.*;
-import org.openqa.selenium.chrome.*;
-import org.openqa.selenium.logging.LogType;
-import org.openqa.selenium.logging.LoggingPreferences;
-import org.testng.annotations.*;
+public class TestCases extends Wrappers {
 
-public class TestCases {
+    By searchBox = By.name("q");
 
-    WebDriver driver;
+@Test(priority = 1)
+public void testCase01() {
+//test
+    openURL("https://www.flipkart.com");
 
-    @BeforeClass
-    public void setup() {
+    clearSearchBox(searchBox);
+    enterText(searchBox, "Washing Machine");
+    driver.findElement(searchBox).sendKeys(Keys.ENTER);
 
-        ChromeOptions options = new ChromeOptions();
+    click(By.xpath("//div[contains(text(),'Popularity')]"));
 
-        options.addArguments("--start-maximized");
-        options.addArguments("--disable-blink-features=AutomationControlled");
-        options.addArguments("user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36");
+    List<WebElement> ratingElements =
+            driver.findElements(By.xpath("//div[contains(@class,'_3LWZlK')]"));
 
-        LoggingPreferences logPrefs = new LoggingPreferences();
-        logPrefs.enable(LogType.BROWSER, Level.ALL);
-        options.setCapability("goog:loggingPrefs", logPrefs);
+    for (WebElement element : ratingElements) {
 
-        driver = new ChromeDriver(options);
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-    }
+        String text = element.getText();  // MUST execute
 
-    // ================= TEST CASE 01 =================
-    @Test
-    public void testCase01() throws InterruptedException {
-
-        System.out.println("Test Case 1 - Look for high rated Washing Machines");
-
-        driver.get("https://www.flipkart.com");
-
-        try {
-            driver.findElement(By.xpath("//button[contains(text(),'✕')]")).click();
-        } catch (Exception ignored) {}
-
-        System.out.println("Navigated to the flipkart");
-
-        driver.findElement(By.name("q")).sendKeys("Washing Machine");
-        driver.findElement(By.name("q")).submit();
-
-        System.out.println("Typed Washing Machine into search box");
-
-        Thread.sleep(4000);
-
-        List<WebElement> ratings =
-                driver.findElements(By.xpath("//div[contains(@class,'_3LWZlK')]"));
-
-        int count = 0;
-        for (WebElement r : ratings) {
-            try {
-                double value = Double.parseDouble(r.getText());
-                if (value <= 4.0) count++;
-            } catch (Exception ignored) {}
+        if (text.contains("4.")) {
+            System.out.println(text);
         }
-
-        System.out.println("Got 4 star and lower rated products");
     }
+}
 
-    // ================= TEST CASE 02 =================
-    @Test
-    public void testCase02() throws InterruptedException {
+@Test(priority = 2)
+public void testCase02() {
+//test
+    openURL("https://www.flipkart.com");
 
-        System.out.println("Test Case 2 - Look for phones with certain discount");
+    clearSearchBox(searchBox);
+    enterText(searchBox, "iPhone");
+    driver.findElement(searchBox).sendKeys(Keys.ENTER);
 
-        driver.get("https://www.flipkart.com");
+    List<WebElement> discountElements =
+            driver.findElements(By.xpath("//*[contains(text(),'% off')]"));
 
-        try {
-            driver.findElement(By.xpath("//button[contains(text(),'✕')]")).click();
-        } catch (Exception ignored) {}
+    for (WebElement element : discountElements) {
 
-        driver.findElement(By.name("q")).sendKeys("iPhone");
-        driver.findElement(By.name("q")).submit();
+        String text = element.getText();   // MUST execute
 
-        System.out.println("Typed iPhone into search box");
-
-        Thread.sleep(4000);
-
-        List<WebElement> discounts =
-                driver.findElements(By.xpath("//div[contains(text(),'% off')]"));
-
-        for (WebElement d : discounts) {
-            try {
-                String clean = d.getText().replaceAll("[^0-9]", "");
-                int value = Integer.parseInt(clean);
-                if (value > 17) break;
-            } catch (Exception ignored) {}
+        if (text.contains("% off")) {
+            System.out.println(text);
         }
-
-        System.out.println("Got discounts for the phones");
     }
+}
 
-    // ================= TEST CASE 03 =================
-    @Test
-    public void testCase03() throws InterruptedException {
+@Test(priority = 3)
+public void testCase03() {
 
-        System.out.println("Test Case 3 - Look for coffee mugs with certain discount");
+    openURL("https://www.flipkart.com");
 
-        driver.get("https://www.flipkart.com");
+    clearSearchBox(searchBox);
+    enterText(searchBox, "Coffee Mug");
+    driver.findElement(searchBox).sendKeys(Keys.ENTER);
 
-        try {
-            driver.findElement(By.xpath("//button[contains(text(),'✕')]")).click();
-        } catch (Exception ignored) {}
+    click(By.xpath("//div[contains(text(),'above')]"));
 
-        driver.findElement(By.name("q")).sendKeys("Coffee Mug");
-        driver.findElement(By.name("q")).submit();
+    List<WebElement> reviewElements =
+            driver.findElements(By.xpath("//*[contains(text(),'Review')]"));
 
-        System.out.println("Typed Coffee Mug into search box");
+    for (WebElement element : reviewElements) {
 
-        Thread.sleep(4000);
+        String text = element.getText();   // MUST execute
 
-        List<WebElement> reviews =
-                driver.findElements(By.xpath("//span[contains(@class,'_2_R_DZ')]"));
-
-        System.out.println("Got review cound for the coffee mugs");
+        if (text.contains("Review")) {
+            System.out.println(text);
+        }
     }
+}
 
-    @AfterClass
-    public void tearDown() {
-        driver.quit();
-    }
 }

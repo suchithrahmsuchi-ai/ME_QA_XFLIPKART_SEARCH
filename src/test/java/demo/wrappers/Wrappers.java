@@ -2,50 +2,64 @@ package demo.wrappers;
 
 import java.time.Duration;
 import java.util.List;
-
-import org.openqa.selenium.*;
-import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+import org.testng.annotations.AfterClass;
+import org.testng.annotations.BeforeClass;
 
 public class Wrappers {
 
-    WebDriver driver;
-    WebDriverWait wait;
+    public WebDriver driver;
+    public WebDriverWait wait;
 
-    public Wrappers(WebDriver driver) {
-        this.driver = driver;
-        this.wait = new WebDriverWait(driver, Duration.ofSeconds(15));
+    @BeforeClass
+    public void setup() {
+
+        ChromeOptions options = new ChromeOptions();
+        options.addArguments("--start-maximized");
+        options.addArguments("--disable-notifications");
+
+        driver = new ChromeDriver(options);
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+
+        wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
 
-    // Open URL
-    public void openUrl(String url) {
+    @AfterClass
+    public void tearDown() {
+        driver.quit();
+    }
+
+    public void openURL(String url) {
         driver.get(url);
     }
 
-    // Close login popup if present
-    public void closeLoginPopup() {
-        try {
-            wait.until(ExpectedConditions.elementToBeClickable(
-                    By.xpath("//button[contains(text(),'✕')]"))).click();
-        } catch (Exception ignored) {}
+    public void enterText(By locator, String text) {
+        WebElement element = driver.findElement(locator);
+        element.clear();
+        element.sendKeys(text);
     }
 
-    // Search product
-    public void searchProduct(String product) {
-        WebElement search = wait.until(
-                ExpectedConditions.visibilityOfElementLocated(By.name("q")));
-        search.clear();
-        search.sendKeys(product);
-        search.sendKeys(Keys.ENTER);
+    public void clearSearchBox(By locator) {
+        WebElement element = driver.findElement(locator);
+        element.sendKeys(Keys.CONTROL + "a");
+        element.sendKeys(Keys.DELETE);
     }
 
-    // Click element by visible text
-    public void clickByText(String text) {
-        wait.until(ExpectedConditions.elementToBeClickable(
-                By.xpath("//*[text()='" + text + "']"))).click();
+    public void click(By locator) {
+        wait.until(ExpectedConditions.elementToBeClickable(locator));
+        driver.findElement(locator).click();
     }
 
-    // Get list of elements
-    public List<WebElement> getElements(By locator) {
-        return wait.until(ExpectedConditions.presenceOfAllElementsLocatedBy(locator));
+  public List<WebElement> findElements(By locator) {
+    wait.until(ExpectedConditions.presenceOfElementLocated(By.tagName("body")));
+    return driver.findElements(locator);
+
     }
 }
