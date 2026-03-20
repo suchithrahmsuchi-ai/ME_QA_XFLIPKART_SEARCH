@@ -5,88 +5,412 @@
             "RESPONSE": null
         },
         {
-            "COMMAND": "[1771575201.989][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [  ],\n            \"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
-            "RESPONSE": "[1771575203.010][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"145.0.7632.77\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"145.0.7632.77 (da516187054a90a4669ee732027b919261341392-refs/branch-heads/7632_45@{#16})\",\n         \"userDataDir\": \"C:\\\\Users\\\\suchi\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir26120_1350567508\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:62897\"\n      },\n      \"goog:processID\": 27400,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"22abd3fbea9338ae977538cc120b30de\"\n}\n"
+            "COMMAND": "[1773987424.022][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [ \"--remote-allow-origins=*\" ],\n            \"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\",\n            \"driver\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
+            "RESPONSE": "[1773987425.014][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"146.0.7680.153\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"146.0.7680.153 (85fd829a1b2049479ead5ed578f5ed105a094fe4-refs/branch-heads/7680@{#2745})\",\n         \"userDataDir\": \"C:\\\\Users\\\\suchi\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir22364_874106830\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:63890\"\n      },\n      \"goog:processID\": 21888,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"aa5d60f02026208fa46d56de5936789e\"\n}\n"
         },
         {
-            "COMMAND": "[1771575203.326][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
-            "RESPONSE": "[1771575208.818][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE Navigate\n"
+            "COMMAND": "[1773987425.285][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND MaximizeWindow {\n}\n",
+            "RESPONSE": "[1773987425.322][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE MaximizeWindow {\n   \"height\": 832,\n   \"width\": 1552,\n   \"x\": -7,\n   \"y\": -7\n}\n"
         },
         {
-            "COMMAND": "[1771575208.824][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"button._2KpZ6l._2doB4z\"\n}\n",
-            "RESPONSE": "[1771575208.912][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"button._2KpZ6l._2doB4z\"}\n  (Session info: chrome=145.0.7632.77)\n"
+            "COMMAND": "[1773987425.394][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1773987429.326][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE Navigate\n"
         },
         {
-            "COMMAND": "[1771575208.936][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1771575208.978][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.980A071EE566E2803542C8F53609970A.d.00CCB4D58FAB9FEBA33ACDF97C860613.e.28\"\n}\n"
+            "COMMAND": "[1773987429.361][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987429.427][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
         },
         {
-            "COMMAND": "[1771575208.989][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND TypeElement {\n   \"id\": \"f.980A071EE566E2803542C8F53609970A.d.00CCB4D58FAB9FEBA33ACDF97C860613.e.28\",\n   \"text\": \"Washing Machine\",\n   \"value\": [ \"W\", \"a\", \"s\", \"h\", \"i\", \"n\", \"g\", \" \", \"M\", \"a\", \"c\", \"h\", \"i\", \"n\", \"e\" ]\n}\n",
-            "RESPONSE": "[1771575209.503][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE TypeElement\n"
+            "COMMAND": "[1773987429.949][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987429.961][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.5FB4866B782B9396CA7DDF79C007AA07.e.109\"\n}\n"
         },
         {
-            "COMMAND": "[1771575209.509][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1771575209.528][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.980A071EE566E2803542C8F53609970A.d.00CCB4D58FAB9FEBA33ACDF97C860613.e.28\"\n}\n"
+            "COMMAND": "[1773987430.009][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987430.021][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.5FB4866B782B9396CA7DDF79C007AA07.e.109\"\n}\n"
         },
         {
-            "COMMAND": "[1771575215.987][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'_3LWZlK')]\"\n}\n",
-            "RESPONSE": "[1771575216.006][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE FindElements [  ]\n"
+            "COMMAND": "[1773987430.029][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND ClickElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.5FB4866B782B9396CA7DDF79C007AA07.e.109\"\n}\n",
+            "RESPONSE": "[1773987430.170][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1771575216.017][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
-            "RESPONSE": "[1771575219.783][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE Navigate\n"
+            "COMMAND": "[1773987430.176][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[contains(@name, 'q')]\"\n}\n",
+            "RESPONSE": "[1773987430.201][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.5FB4866B782B9396CA7DDF79C007AA07.e.101\"\n}\n"
         },
         {
-            "COMMAND": "[1771575219.787][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"button._2KpZ6l._2doB4z\"\n}\n",
-            "RESPONSE": "[1771575219.817][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"button._2KpZ6l._2doB4z\"}\n  (Session info: chrome=145.0.7632.77)\n"
+            "COMMAND": "[1773987430.229][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[contains(@name, 'q')]\"\n}\n",
+            "RESPONSE": "[1773987430.238][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.5FB4866B782B9396CA7DDF79C007AA07.e.101\"\n}\n"
         },
         {
-            "COMMAND": "[1771575219.821][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1771575219.837][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.980A071EE566E2803542C8F53609970A.d.98685EC00812A2C5447A3D6787B326FF.e.285\"\n}\n"
+            "COMMAND": "[1773987430.243][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND ClearElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.5FB4866B782B9396CA7DDF79C007AA07.e.101\"\n}\n",
+            "RESPONSE": "[1773987430.293][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE ClearElement\n"
         },
         {
-            "COMMAND": "[1771575219.848][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND TypeElement {\n   \"id\": \"f.980A071EE566E2803542C8F53609970A.d.98685EC00812A2C5447A3D6787B326FF.e.285\",\n   \"text\": \"iPhone\",\n   \"value\": [ \"i\", \"P\", \"h\", \"o\", \"n\", \"e\" ]\n}\n",
-            "RESPONSE": "[1771575219.980][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE TypeElement\n"
+            "COMMAND": "[1773987430.301][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND TypeElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.5FB4866B782B9396CA7DDF79C007AA07.e.101\",\n   \"text\": \"Washing Machine\",\n   \"value\": [ \"W\", \"a\", \"s\", \"h\", \"i\", \"n\", \"g\", \" \", \"M\", \"a\", \"c\", \"h\", \"i\", \"n\", \"e\" ]\n}\n",
+            "RESPONSE": "[1773987430.489][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1771575220.019][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1771575220.065][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.980A071EE566E2803542C8F53609970A.d.98685EC00812A2C5447A3D6787B326FF.e.285\"\n}\n"
+            "COMMAND": "[1773987430.530][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND TypeElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.5FB4866B782B9396CA7DDF79C007AA07.e.101\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
+            "RESPONSE": "[1773987434.235][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1771575226.017][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'% off')]\"\n}\n",
-            "RESPONSE": "[1771575226.038][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE FindElements [  ]\n"
+            "COMMAND": "[1773987434.247][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(text(), 'Sort By')]/following-sibling::div[contains(text(), 'Popularity')]\"\n}\n",
+            "RESPONSE": "[1773987434.274][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.F48525C31A3742E0430029B129BBACB0.e.446\"\n}\n"
         },
         {
-            "COMMAND": "[1771575226.047][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
-            "RESPONSE": "[1771575228.512][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE Navigate\n"
+            "COMMAND": "[1773987434.362][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(text(), 'Sort By')]/following-sibling::div[contains(text(), 'Popularity')]\"\n}\n",
+            "RESPONSE": "[1773987434.390][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.F48525C31A3742E0430029B129BBACB0.e.446\"\n}\n"
         },
         {
-            "COMMAND": "[1771575228.517][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"button._2KpZ6l._2doB4z\"\n}\n",
-            "RESPONSE": "[1771575228.541][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"button._2KpZ6l._2doB4z\"}\n  (Session info: chrome=145.0.7632.77)\n"
+            "COMMAND": "[1773987434.395][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND ClickElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.F48525C31A3742E0430029B129BBACB0.e.446\"\n}\n",
+            "RESPONSE": "[1773987434.556][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1771575228.548][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1771575228.559][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.980A071EE566E2803542C8F53609970A.d.75E8EBCA9C2C7BCBAC1FD7CD790BC29D.e.529\"\n}\n"
+            "COMMAND": "[1773987434.566][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id, 'productRating')]/div[text() \\u003C= 4]\"\n}\n",
+            "RESPONSE": "[1773987434.582][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElements [  ]\n"
         },
         {
-            "COMMAND": "[1771575228.564][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND TypeElement {\n   \"id\": \"f.980A071EE566E2803542C8F53609970A.d.75E8EBCA9C2C7BCBAC1FD7CD790BC29D.e.529\",\n   \"text\": \"Coffee Mug\",\n   \"value\": [ \"C\", \"o\", \"f\", \"f\", \"e\", \"e\", \" \", \"M\", \"u\", \"g\" ]\n}\n",
-            "RESPONSE": "[1771575228.715][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE TypeElement\n"
+            "COMMAND": "[1773987434.630][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1773987437.237][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE Navigate\n"
         },
         {
-            "COMMAND": "[1771575228.719][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1771575228.731][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.980A071EE566E2803542C8F53609970A.d.75E8EBCA9C2C7BCBAC1FD7CD790BC29D.e.529\"\n}\n"
+            "COMMAND": "[1773987437.244][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987437.275][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
         },
         {
-            "COMMAND": "[1771575235.179][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@title,'4')]\"\n}\n",
-            "RESPONSE": "[1771575235.199][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.980A071EE566E2803542C8F53609970A.d.3FF921B9DF3269CD72CDAB851BE7C7EA.e.637\"\n} ]\n"
+            "COMMAND": "[1773987437.796][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987437.806][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
         },
         {
-            "COMMAND": "[1771575235.206][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND ClickElement {\n   \"id\": \"f.980A071EE566E2803542C8F53609970A.d.3FF921B9DF3269CD72CDAB851BE7C7EA.e.637\"\n}\n",
-            "RESPONSE": "[1771575235.388][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE ClickElement\n"
+            "COMMAND": "[1773987438.316][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987438.589][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
         },
         {
-            "COMMAND": "[1771575238.396][INFO]: [22abd3fbea9338ae977538cc120b30de] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class,'_2_R_DZ')]\"\n}\n",
-            "RESPONSE": "[1771575238.414][INFO]: [22abd3fbea9338ae977538cc120b30de] RESPONSE FindElements [  ]\n"
+            "COMMAND": "[1773987439.100][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987439.125][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
+        },
+        {
+            "COMMAND": "[1773987439.643][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987439.682][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
+        },
+        {
+            "COMMAND": "[1773987440.187][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987440.197][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
+        },
+        {
+            "COMMAND": "[1773987440.707][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987440.720][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
+        },
+        {
+            "COMMAND": "[1773987440.735][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[contains(@name, 'q')]\"\n}\n",
+            "RESPONSE": "[1773987440.773][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.A2B010983CB895FA199716DC44E9EB0A.e.542\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987440.796][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[contains(@name, 'q')]\"\n}\n",
+            "RESPONSE": "[1773987440.806][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.A2B010983CB895FA199716DC44E9EB0A.e.542\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987440.811][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND ClearElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.A2B010983CB895FA199716DC44E9EB0A.e.542\"\n}\n",
+            "RESPONSE": "[1773987440.855][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE ClearElement\n"
+        },
+        {
+            "COMMAND": "[1773987440.861][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND TypeElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.A2B010983CB895FA199716DC44E9EB0A.e.542\",\n   \"text\": \"iPhone\",\n   \"value\": [ \"i\", \"P\", \"h\", \"o\", \"n\", \"e\" ]\n}\n",
+            "RESPONSE": "[1773987440.973][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1773987440.981][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND TypeElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.A2B010983CB895FA199716DC44E9EB0A.e.542\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
+            "RESPONSE": "[1773987442.843][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1773987442.848][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(text(), '% off')]\"\n}\n",
+            "RESPONSE": "[1773987442.877][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.834\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.835\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.836\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.837\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.838\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.839\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.840\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.841\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.842\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.843\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.844\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.845\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.846\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1773987442.883][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.834\"\n}\n",
+            "RESPONSE": "[1773987442.903][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"7% off\"\n"
+        },
+        {
+            "COMMAND": "[1773987442.907][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.835\"\n}\n",
+            "RESPONSE": "[1773987442.921][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"7% off\"\n"
+        },
+        {
+            "COMMAND": "[1773987442.926][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.836\"\n}\n",
+            "RESPONSE": "[1773987442.939][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"7% off\"\n"
+        },
+        {
+            "COMMAND": "[1773987442.942][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.837\"\n}\n",
+            "RESPONSE": "[1773987442.954][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"6% off\"\n"
+        },
+        {
+            "COMMAND": "[1773987442.959][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.838\"\n}\n",
+            "RESPONSE": "[1773987442.972][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"6% off\"\n"
+        },
+        {
+            "COMMAND": "[1773987442.979][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.839\"\n}\n",
+            "RESPONSE": "[1773987442.992][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"7% off\"\n"
+        },
+        {
+            "COMMAND": "[1773987442.997][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.840\"\n}\n",
+            "RESPONSE": "[1773987443.012][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"8% off\"\n"
+        },
+        {
+            "COMMAND": "[1773987443.016][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.841\"\n}\n",
+            "RESPONSE": "[1773987443.031][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"7% off\"\n"
+        },
+        {
+            "COMMAND": "[1773987443.035][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.842\"\n}\n",
+            "RESPONSE": "[1773987443.049][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"6% off\"\n"
+        },
+        {
+            "COMMAND": "[1773987443.053][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.843\"\n}\n",
+            "RESPONSE": "[1773987443.065][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"16% off\"\n"
+        },
+        {
+            "COMMAND": "[1773987443.070][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.844\"\n}\n",
+            "RESPONSE": "[1773987443.082][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"6% off\"\n"
+        },
+        {
+            "COMMAND": "[1773987443.085][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.845\"\n}\n",
+            "RESPONSE": "[1773987443.100][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"16% off\"\n"
+        },
+        {
+            "COMMAND": "[1773987443.104][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.540453433C4E04369B019F3E9CBC6E1D.e.846\"\n}\n",
+            "RESPONSE": "[1773987443.117][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"8% off\"\n"
+        },
+        {
+            "COMMAND": "[1773987443.125][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1773987445.095][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE Navigate\n"
+        },
+        {
+            "COMMAND": "[1773987445.100][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987445.166][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
+        },
+        {
+            "COMMAND": "[1773987445.673][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987445.723][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
+        },
+        {
+            "COMMAND": "[1773987446.226][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987446.237][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
+        },
+        {
+            "COMMAND": "[1773987446.744][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987446.753][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
+        },
+        {
+            "COMMAND": "[1773987447.262][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987447.271][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
+        },
+        {
+            "COMMAND": "[1773987447.778][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987447.793][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
+        },
+        {
+            "COMMAND": "[1773987448.305][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[contains(text(), 'access to your Orders')]/../../../../span\"\n}\n",
+            "RESPONSE": "[1773987448.315][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[contains(text(), 'access to your Orders')]/../../../../span\"}\n  (Session info: chrome=146.0.7680.153)\n"
+        },
+        {
+            "COMMAND": "[1773987448.320][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[contains(@name, 'q')]\"\n}\n",
+            "RESPONSE": "[1773987448.329][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.3E1891C10A07EC72294B5F56C2E3A3D4.e.951\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987448.346][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[contains(@name, 'q')]\"\n}\n",
+            "RESPONSE": "[1773987448.354][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.3E1891C10A07EC72294B5F56C2E3A3D4.e.951\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987448.357][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND ClearElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.3E1891C10A07EC72294B5F56C2E3A3D4.e.951\"\n}\n",
+            "RESPONSE": "[1773987448.388][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE ClearElement\n"
+        },
+        {
+            "COMMAND": "[1773987448.393][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND TypeElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.3E1891C10A07EC72294B5F56C2E3A3D4.e.951\",\n   \"text\": \"Coffee Mug\",\n   \"value\": [ \"C\", \"o\", \"f\", \"f\", \"e\", \"e\", \" \", \"M\", \"u\", \"g\" ]\n}\n",
+            "RESPONSE": "[1773987448.503][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1773987448.510][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND TypeElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.3E1891C10A07EC72294B5F56C2E3A3D4.e.951\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
+            "RESPONSE": "[1773987453.424][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1773987453.429][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@title, '4') and contains(@title, '& above')]\"\n}\n",
+            "RESPONSE": "[1773987453.463][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.A41DD7FA67C734E2DCDF8E2C1DCC3B05.e.1208\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987453.486][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@title, '4') and contains(@title, '& above')]\"\n}\n",
+            "RESPONSE": "[1773987453.496][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.A41DD7FA67C734E2DCDF8E2C1DCC3B05.e.1208\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987453.502][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND ClickElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.A41DD7FA67C734E2DCDF8E2C1DCC3B05.e.1208\"\n}\n",
+            "RESPONSE": "[1773987453.673][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1773987453.680][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND Refresh {\n}\n",
+            "RESPONSE": "[1773987455.287][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE Refresh\n"
+        },
+        {
+            "COMMAND": "[1773987455.294][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@data-tkid, '.SEARCH')]\"\n}\n",
+            "RESPONSE": "[1773987455.318][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1459\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1460\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1461\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1462\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1463\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1464\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1465\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1466\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1467\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1468\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1469\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1470\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1471\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1472\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1473\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1474\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1475\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1476\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1477\"\n}, \"...\" ]\n"
+        },
+        {
+            "COMMAND": "[1773987455.323][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(@id, 'productRating')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1773987455.342][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1484\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1485\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1486\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1487\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1488\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1489\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1490\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1491\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1492\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1493\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1494\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1495\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1496\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1497\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1498\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1499\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1500\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1501\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1502\"\n}, \"...\" ]\n"
+        },
+        {
+            "COMMAND": "[1773987455.347][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1484\"\n}\n",
+            "RESPONSE": "[1773987455.359][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(3,469)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.362][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1485\"\n}\n",
+            "RESPONSE": "[1773987455.374][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(3,838)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.377][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1486\"\n}\n",
+            "RESPONSE": "[1773987455.387][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(1,538)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.390][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1487\"\n}\n",
+            "RESPONSE": "[1773987455.400][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(506)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.405][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1488\"\n}\n",
+            "RESPONSE": "[1773987455.414][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(65)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.418][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1489\"\n}\n",
+            "RESPONSE": "[1773987455.429][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(4)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.433][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1490\"\n}\n",
+            "RESPONSE": "[1773987455.444][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(3)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.449][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1491\"\n}\n",
+            "RESPONSE": "[1773987455.462][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(338)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.465][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1492\"\n}\n",
+            "RESPONSE": "[1773987455.477][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(38)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.481][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1493\"\n}\n",
+            "RESPONSE": "[1773987455.493][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(3)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.496][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1494\"\n}\n",
+            "RESPONSE": "[1773987455.508][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(6)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.511][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1495\"\n}\n",
+            "RESPONSE": "[1773987455.522][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(457)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.525][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1496\"\n}\n",
+            "RESPONSE": "[1773987455.536][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(253)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.539][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1497\"\n}\n",
+            "RESPONSE": "[1773987455.549][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(254)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.552][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1498\"\n}\n",
+            "RESPONSE": "[1773987455.561][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(3)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.564][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1499\"\n}\n",
+            "RESPONSE": "[1773987455.575][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(4,474)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.579][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1500\"\n}\n",
+            "RESPONSE": "[1773987455.588][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(34)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.592][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1501\"\n}\n",
+            "RESPONSE": "[1773987455.602][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(5)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.605][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1502\"\n}\n",
+            "RESPONSE": "[1773987455.614][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(1,579)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.618][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1503\"\n}\n",
+            "RESPONSE": "[1773987455.627][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(40)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.630][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1504\"\n}\n",
+            "RESPONSE": "[1773987455.639][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(4)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.642][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1505\"\n}\n",
+            "RESPONSE": "[1773987455.652][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(61)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.655][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1506\"\n}\n",
+            "RESPONSE": "[1773987455.666][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(203)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.669][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1507\"\n}\n",
+            "RESPONSE": "[1773987455.678][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(492)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.681][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1508\"\n}\n",
+            "RESPONSE": "[1773987455.691][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"(2)\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.699][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindChildElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1474\",\n   \"using\": \"xpath\",\n   \"value\": \"./a[2]\"\n}\n",
+            "RESPONSE": "[1773987455.772][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1524\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987455.778][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1524\"\n}\n",
+            "RESPONSE": "[1773987455.827][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"INDITATVVA Golden Transfer White Coffee/Tea/Milk, Micro...\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.832][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindChildElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1474\",\n   \"using\": \"xpath\",\n   \"value\": \"./a//img\"\n}\n",
+            "RESPONSE": "[1773987455.877][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1408\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987455.901][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindChildElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1460\",\n   \"using\": \"xpath\",\n   \"value\": \"./a[2]\"\n}\n",
+            "RESPONSE": "[1773987455.913][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1526\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987455.916][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1526\"\n}\n",
+            "RESPONSE": "[1773987455.927][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"YUMWARE Snoopy_Brown Plastic, Stainless Steel Coffee Mu...\"\n"
+        },
+        {
+            "COMMAND": "[1773987455.932][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindChildElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1460\",\n   \"using\": \"xpath\",\n   \"value\": \"./a//img\"\n}\n",
+            "RESPONSE": "[1773987455.944][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1349\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987455.963][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindChildElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1459\",\n   \"using\": \"xpath\",\n   \"value\": \"./a[2]\"\n}\n",
+            "RESPONSE": "[1773987455.979][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1527\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987455.982][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1527\"\n}\n",
+            "RESPONSE": "[1773987455.996][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"OFFYX Stainless Steel Tea Cup Stainless Steel Coffee wi...\"\n"
+        },
+        {
+            "COMMAND": "[1773987456.001][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindChildElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1459\",\n   \"using\": \"xpath\",\n   \"value\": \"./a//img\"\n}\n",
+            "RESPONSE": "[1773987456.013][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1346\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987456.031][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindChildElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1477\",\n   \"using\": \"xpath\",\n   \"value\": \"./a[2]\"\n}\n",
+            "RESPONSE": "[1773987456.046][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1528\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987456.050][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1528\"\n}\n",
+            "RESPONSE": "[1773987456.061][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"ZORI Premium Quality \\\" Shinchan High On Music \\\" Printed...\"\n"
+        },
+        {
+            "COMMAND": "[1773987456.065][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindChildElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1477\",\n   \"using\": \"xpath\",\n   \"value\": \"./a//img\"\n}\n",
+            "RESPONSE": "[1773987456.076][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1423\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987456.093][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindChildElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1461\",\n   \"using\": \"xpath\",\n   \"value\": \"./a[2]\"\n}\n",
+            "RESPONSE": "[1773987456.105][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1529\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773987456.108][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND GetElementText {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1529\"\n}\n",
+            "RESPONSE": "[1773987456.119][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE GetElementText \"ZORI Golden Marble Ceramic Coffees for Daily Use Microw...\"\n"
+        },
+        {
+            "COMMAND": "[1773987456.122][INFO]: [aa5d60f02026208fa46d56de5936789e] COMMAND FindChildElement {\n   \"id\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1461\",\n   \"using\": \"xpath\",\n   \"value\": \"./a//img\"\n}\n",
+            "RESPONSE": "[1773987456.134][INFO]: [aa5d60f02026208fa46d56de5936789e] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.A631BF2431C8F9244801CCC56BE7F98C.d.0982FB5CAF0464FB0FAAF20BFDA48DE1.e.1352\"\n}\n"
         }
     ]
 }

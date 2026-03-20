@@ -1,84 +1,124 @@
 package demo;
 
-import demo.wrappers.Wrappers;
-import java.util.List;
 import org.openqa.selenium.By;
-import org.openqa.selenium.Keys;
-import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeDriverService;
+import org.openqa.selenium.chrome.ChromeOptions;
+import org.openqa.selenium.logging.LogType;
+import org.openqa.selenium.logging.LoggingPreferences;
+import org.testng.annotations.AfterTest;
+import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
 
-public class TestCases extends Wrappers {
+import java.util.ArrayList;
+import java.util.List;
+import java.util.logging.Level;
 
-    By searchBox = By.name("q");
 
-@Test(priority = 1)
-public void testCase01() {
-//test
-    openURL("https://www.flipkart.com");
+// import io.github.bonigarcia.wdm.WebDriverManager;
+import demo.wrappers.*;
+//import test.java.demo.wrappers.FlipkartUtils;
+public class TestCases {
+    ChromeDriver driver;
 
-    clearSearchBox(searchBox);
-    enterText(searchBox, "Washing Machine");
-    driver.findElement(searchBox).sendKeys(Keys.ENTER);
+    /*
+     * TODO: Write your tests here with testng @Test annotation. 
+     * Follow `testCase01` `testCase02`... format or what is provided in instructions
+     */
 
-    click(By.xpath("//div[contains(text(),'Popularity')]"));
+     
+    /*
+     * Do not change the provided methods unless necessary, they will help in automation and assessment
+     */
 
-    List<WebElement> ratingElements =
-            driver.findElements(By.xpath("//div[contains(@class,'_3LWZlK')]"));
+    @Test(priority = 1, description = "Verify the sorting functionality by popularity for search term 'washing machine'. Print the count of items with a rating less than or equal to 4 stars.")
+    public void testCase01() {
+        // Launch chrome browser
+        // Navigate to https://www.flipkart.com
+        driver.get("https://www.flipkart.com");
 
-    for (WebElement element : ratingElements) {
+        // Close login popup
+        FlipkartUtils.closeLoginPopup(driver, By.xpath("//p[contains(text(), 'access to your Orders')]/../../../../span"));
 
-        String text = element.getText();  // MUST execute
+        // Search "washing machine" and press enter
+        String searchProduct = "Washing Machine";
+        ActionsWrapper.sendKeysAW(driver, By.xpath("//input[contains(@name, 'q')]"), searchProduct);
 
-        if (text.contains("4.")) {
-            System.out.println(text);
-        }
+        // Click on sort by popularity
+        String sortBy = "Popularity";
+        ActionsWrapper.clickAW(driver, By.xpath("//span[contains(text(), 'Sort By')]/following-sibling::div[contains(text(), '"+ sortBy +"')]"));
+        FlipkartUtils.getProductsCountWithRating(driver, "<=", 4);
     }
-}
 
-@Test(priority = 2)
-public void testCase02() {
-//test
-    openURL("https://www.flipkart.com");
+    @Test(priority = 2, description = "Verify the visibility of titles and discounts for items with more than 17% discount when searching for 'iPhone'. Print the titles and discount percentages.")
+    public void testCase02() {
+        // Launch chrome browser
+        // Navigate to https://www.flipkart.com
+        driver.get("https://www.flipkart.com");
 
-    clearSearchBox(searchBox);
-    enterText(searchBox, "iPhone");
-    driver.findElement(searchBox).sendKeys(Keys.ENTER);
+        // Close login popup
+        FlipkartUtils.closeLoginPopup(driver, By.xpath("//p[contains(text(), 'access to your Orders')]/../../../../span"));
 
-    List<WebElement> discountElements =
-            driver.findElements(By.xpath("//*[contains(text(),'% off')]"));
+        // Search "iphone" and press enter
+        String searchProduct = "iPhone";
+        ActionsWrapper.sendKeysAW(driver, By.xpath("//input[contains(@name, 'q')]"), searchProduct);
 
-    for (WebElement element : discountElements) {
 
-        String text = element.getText();   // MUST execute
-
-        if (text.contains("% off")) {
-            System.out.println(text);
-        }
+        FlipkartUtils.getTitleAndDiscountPercent(driver, ">", 17);
     }
-}
 
-@Test(priority = 3)
-public void testCase03() {
+    @Test(priority = 3, description = "Verify the filter functionality for the search term 'coffee mug'. Select 4 stars and above and print the title and image URL of the 5 items with the highest number of reviews.")
+    public void testCase03() {
+        // Launch chrome browser
+        // Navigate to https://www.flipkart.com
+        driver.get("https://www.flipkart.com");
 
-    openURL("https://www.flipkart.com");
+        // Close login popup
+        FlipkartUtils.closeLoginPopup(driver, By.xpath("//p[contains(text(), 'access to your Orders')]/../../../../span"));
 
-    clearSearchBox(searchBox);
-    enterText(searchBox, "Coffee Mug");
-    driver.findElement(searchBox).sendKeys(Keys.ENTER);
+        // Search "coffee mug" and press enter
+        String searchProduct = "Coffee Mug";
+        ActionsWrapper.sendKeysAW(driver, By.xpath("//input[contains(@name, 'q')]"), searchProduct);
 
-    click(By.xpath("//div[contains(text(),'above')]"));
+        // Click on 4 star and above checkbox
+        int stars = 4;
+        ActionsWrapper.clickAW(driver, By.xpath("//div[contains(@title, '"+ stars +"') and contains(@title, '& above')]"));
 
-    List<WebElement> reviewElements =
-            driver.findElements(By.xpath("//*[contains(text(),'Review')]"));
+        // Refresh page
+        driver.navigate().refresh();
 
-    for (WebElement element : reviewElements) {
-
-        String text = element.getText();   // MUST execute
-
-        if (text.contains("Review")) {
-            System.out.println(text);
-        }
+        // Store title and image url of 5 items with highest number of reviews
+        FlipkartUtils.getTitleAndImageUrl(driver, 5);
     }
-}
 
+    @BeforeTest
+    public void startBrowser()
+    {
+        System.setProperty("java.util.logging.config.file", "logging.properties");
+
+        // NOT NEEDED FOR SELENIUM MANAGER
+        // WebDriverManager.chromedriver().timeout(30).setup();
+
+        ChromeOptions options = new ChromeOptions();
+        LoggingPreferences logs = new LoggingPreferences();
+
+        logs.enable(LogType.BROWSER, Level.ALL);
+        logs.enable(LogType.DRIVER, Level.ALL);
+        options.setCapability("goog:loggingPrefs", logs);
+        options.addArguments("--remote-allow-origins=*");
+
+        System.setProperty(ChromeDriverService.CHROME_DRIVER_LOG_PROPERTY, "build/chromedriver.log"); 
+
+        driver = new ChromeDriver(options);
+
+        driver.manage().window().maximize();
+    }
+
+    @AfterTest
+    public void endTest()
+    {
+        driver.close();
+        driver.quit();
+
+    }
 }

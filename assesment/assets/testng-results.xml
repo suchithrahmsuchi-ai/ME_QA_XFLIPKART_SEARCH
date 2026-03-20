@@ -2,31 +2,31 @@
 <testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-28T11:20:05 IST" name="Test Suite for Buildout" finished-at="2026-02-28T11:21:13 IST" duration-ms="68168">
+  <suite started-at="2026-03-20T11:46:43 IST" name="Test Suite for Buildout" finished-at="2026-03-20T11:47:37 IST" duration-ms="53554">
     <groups>
     </groups>
-    <test started-at="2026-02-28T11:20:05 IST" name="Test Cases for Buildout" finished-at="2026-02-28T11:21:13 IST" duration-ms="68168">
+    <test started-at="2026-03-20T11:46:43 IST" name="Test Cases for Buildout" finished-at="2026-03-20T11:47:37 IST" duration-ms="53554">
       <class name="demo.TestCases">
-        <test-method is-config="true" signature="setup()[pri:0, instance:demo.TestCases@6bca7e0d]" started-at="2026-02-28T11:20:05 IST" name="setup" finished-at="2026-02-28T11:20:12 IST" duration-ms="7650" status="PASS">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:demo.TestCases@539d019]" started-at="2026-03-20T11:46:43 IST" name="startBrowser" finished-at="2026-03-20T11:47:05 IST" duration-ms="21856" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="testCase01()[pri:1, instance:demo.TestCases@6bca7e0d]" started-at="2026-02-28T11:20:12 IST" name="testCase01" finished-at="2026-02-28T11:20:32 IST" duration-ms="19434" status="PASS">
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testCase01()[pri:1, instance:demo.TestCases@539d019]" started-at="2026-03-20T11:47:05 IST" name="testCase01" description="Verify the sorting functionality by popularity for search term &#039;washing machine&#039;. Print the count of items with a rating less than or equal to 4 stars." finished-at="2026-03-20T11:47:14 IST" duration-ms="9196" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCase01 -->
-        <test-method signature="testCase02()[pri:2, instance:demo.TestCases@6bca7e0d]" started-at="2026-02-28T11:20:32 IST" name="testCase02" finished-at="2026-02-28T11:21:06 IST" duration-ms="34490" status="PASS">
+        <test-method signature="testCase02()[pri:2, instance:demo.TestCases@539d019]" started-at="2026-03-20T11:47:14 IST" name="testCase02" description="Verify the visibility of titles and discounts for items with more than 17% discount when searching for &#039;iPhone&#039;. Print the titles and discount percentages." finished-at="2026-03-20T11:47:23 IST" duration-ms="8491" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCase02 -->
-        <test-method signature="testCase03()[pri:3, instance:demo.TestCases@6bca7e0d]" started-at="2026-02-28T11:21:06 IST" name="testCase03" finished-at="2026-02-28T11:21:12 IST" duration-ms="5613" status="PASS">
+        <test-method signature="testCase03()[pri:3, instance:demo.TestCases@539d019]" started-at="2026-03-20T11:47:23 IST" name="testCase03" description="Verify the filter functionality for the search term &#039;coffee mug&#039;. Select 4 stars and above and print the title and image URL of the 5 items with the highest number of reviews." finished-at="2026-03-20T11:47:36 IST" duration-ms="13030" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCase03 -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:demo.TestCases@6bca7e0d]" started-at="2026-02-28T11:21:12 IST" name="tearDown" finished-at="2026-02-28T11:21:13 IST" duration-ms="864" status="PASS">
+        <test-method is-config="true" signature="endTest()[pri:0, instance:demo.TestCases@539d019]" started-at="2026-03-20T11:47:36 IST" name="endTest" finished-at="2026-03-20T11:47:37 IST" duration-ms="862" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tearDown -->
+        </test-method> <!-- endTest -->
       </class> <!-- demo.TestCases -->
     </test> <!-- Test Cases for Buildout -->
   </suite> <!-- Test Suite for Buildout -->
